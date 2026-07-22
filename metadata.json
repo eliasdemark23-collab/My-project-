@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Shoe Landing Page",
+  "description": "A high-converting landing page and UX design specification for a luxury footwear brand featuring black, white, and gold aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

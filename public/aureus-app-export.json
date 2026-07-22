@@ -1,0 +1,108 @@
+{
+  "appInfo": {
+    "name": "Aureus Paris",
+    "version": "1.0.0",
+    "description": "Architectural luxury footwear bench-crafted in Tuscany, Italy with high-contrast minimalist monochrome and subtle gold accents.",
+    "exportTimestamp": "2026-07-21T19:03:00Z"
+  },
+  "designSystem": {
+    "colorPalette": {
+      "primaryBlack": "#111111",
+      "accentGold": "#D4AF37",
+      "canvasLight": "#F5F5F5",
+      "cardBackground": "#FFFFFF",
+      "textPrimary": "#111111",
+      "textSecondary": "#666666",
+      "borderColor": "#E5E5E5"
+    },
+    "typography": {
+      "displayFont": "Playfair Display, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "monoFont": "JetBrains Mono, monospace"
+    },
+    "layout": {
+      "maxWidth": "1280px",
+      "gridColumns": 12,
+      "baseRadius": "0px"
+    }
+  },
+  "products": [
+    {
+      "id": "aur-001",
+      "name": "Aureus Monarch Low-Top",
+      "category": "Minimalist Low-Tops",
+      "price": 420,
+      "originalPrice": 520,
+      "rating": 4.9,
+      "reviewsCount": 184,
+      "badge": "Best Seller",
+      "materials": ["Full-Grain Tuscan Nappa Leather", "24k Gold Monogram Eyelets", "Hand-Stitched Margom Outsole"],
+      "colors": [
+        { "name": "Obsidian Gold", "hex": "#111111" },
+        { "name": "Pure Alabaster", "hex": "#FFFFFF" }
+      ],
+      "availableSizes": [40, 41, 42, 43, 44, 45],
+      "inStock": true
+    },
+    {
+      "id": "aur-002",
+      "name": "Sovereign High-Top Atelier",
+      "category": "Sovereign High-Tops",
+      "price": 580,
+      "originalPrice": 650,
+      "rating": 5.0,
+      "reviewsCount": 92,
+      "badge": "Limited Edition",
+      "materials": ["Italian Calfskin Suede", "Ankle Padded Cuff", "Custom Gold Heel Plate"],
+      "colors": [
+        { "name": "Tuscan Midnight", "hex": "#0D0D0D" },
+        { "name": "Raw Taupe", "hex": "#8C8275" }
+      ],
+      "availableSizes": [40, 41, 42, 43, 44],
+      "inStock": true
+    },
+    {
+      "id": "aur-003",
+      "name": "Monolith Urban Runner",
+      "category": "Urban Runners",
+      "price": 490,
+      "rating": 4.8,
+      "reviewsCount": 115,
+      "badge": "New Arrival",
+      "materials": ["Breathable Knit Mesh", "Vegetable-Tanned Leather Overlays", "Vibram Cushion Sole"],
+      "colors": [
+        { "name": "Core Black", "hex": "#181818" },
+        { "name": "Chalk White", "hex": "#F0F0F0" }
+      ],
+      "availableSizes": [39, 40, 41, 42, 43, 44, 45, 46],
+      "inStock": true
+    },
+    {
+      "id": "aur-004",
+      "name": "Aureus Velvet Mule No. 4",
+      "category": "Luxury Mules",
+      "price": 360,
+      "originalPrice": 420,
+      "rating": 4.9,
+      "reviewsCount": 68,
+      "materials": ["Florentine Velvet", "Lambskin Lining", "Embossed Leather Sole"],
+      "colors": [
+        { "name": "Deep Onyx", "hex": "#080808" }
+      ],
+      "availableSizes": [40, 41, 42, 43, 44],
+      "inStock": true
+    }
+  ],
+  "faq": [
+    {
+      "category": "SIZING",
+      "question": "How do Aureus shoes fit compared to standard EU sizing?",
+      "answer": "Our footwear fits true to standard European sizing. If you wear half sizes, we recommend sizing down for low-top silhouettes and sizing up for high-tops."
+    },
+    {
+      "category": "SHIPPING",
+      "question": "What are your delivery times and shipping costs?",
+      "answer": "We offer complimentary worldwide DHL Express shipping on all orders over $300. Orders are dispatched from our Tuscan atelier within 24 hours."
+    }
+  ]
+}
